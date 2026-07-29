@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -18,25 +18,26 @@
         <section id="main-container">
             <header>
                 <h2>
-                    Digite temperatura en ° Celcius
+                    Digite temperatura en ° Celsius
                 </h2>
             </header>
             <form id="formulario">
-                <input type="text" id="txtDato" placeholder="Solo números...">
-                <button type="submit" id="btn-agregar">Agregar</button>
+                <div id="entrada">
+                    <input type="number" id="txtDato" placeholder="Ej. 25" step="any" required>
+                    <button type="submit" id="btn-agregar">Convertir</button>
+                </div>
+                <div id="farenheit">
+                    <h3>°Fahrenheit: </h3>
+                    <span id="mostrarF"></span>
+                </div>
+                <div id="kelvin">
+                    <h3>Kelvin: </h3>
+                    <span id="mostrarK"></span>
+                </div>
             </form>
-            <section id="farenheit">
-                <h3>°Farenheit: </h3>
-                <label id="mostrarF"></label>
-            </section>
-            <section id="kelvin">
-                <h3>°Kelvin: </h3>
-                <label id="mostrarK"></label>
-            </section>
         </section>
-
-
     </main>
+    <script src="app.js"></script>
 </body>
 
 </html>
